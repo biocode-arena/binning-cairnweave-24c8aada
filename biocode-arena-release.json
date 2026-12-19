@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "24c8aadaff10db3d3a9053827688d49467b6fb6b85dfd4deb5f80d94cb1c37db",
+  "bench": "binning",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.178.0",
+    "context": "none",
+    "development_id": "20261219T070933688124_binning_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "530f04ccd597cb20c800c65719c9d8c52bc8d61b61fc0b42ee540a97cbe88566",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "d4339174c3a19c56b19bdc2ab36cf084af77cbf7f6963baca2a9825511157a7f",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "CairnWeave"
+}

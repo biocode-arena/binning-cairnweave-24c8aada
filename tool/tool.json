@@ -1,0 +1,7 @@
+{
+  "name": "CairnWeave",
+  "version": "0.3.0",
+  "execution_profiles": [
+    {"device": "cpu", "sequence_type": "dna"}
+  ]
+}
